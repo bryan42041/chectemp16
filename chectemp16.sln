@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "chectemp16", "chectemp16\chectemp16.csproj", "{5F489568-C45A-4E7F-88AC-FA3FE6A79E19}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F489568-C45A-4E7F-88AC-FA3FE6A79E19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F489568-C45A-4E7F-88AC-FA3FE6A79E19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F489568-C45A-4E7F-88AC-FA3FE6A79E19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F489568-C45A-4E7F-88AC-FA3FE6A79E19}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {975B2AC2-CB7E-4125-A468-4CCB3AA19786}
+	EndGlobalSection
+EndGlobal
